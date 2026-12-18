@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/jash1613/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/jash1613/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/jash1613/Leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/jash1613/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2553-separate-the-digits-in-an-array](https://github.com/jash1613/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/jash1613/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jash1613/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -602,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/jash1613/Leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/jash1613/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/jash1613/Leetcode/tree/master/0342-power-of-four) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/jash1613/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Backtracking
 |  |
 | ------- |
