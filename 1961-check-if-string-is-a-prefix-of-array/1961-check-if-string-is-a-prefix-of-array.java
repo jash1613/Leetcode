@@ -8,6 +8,10 @@ class Solution {
              {
                 return true;
              }
+             if(s1.length()>s.length())
+             {
+                return false;
+             }
         }
         return false;
     }
